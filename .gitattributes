@@ -1,1 +1,2 @@
-headers/**/*.h linguist-language=C
+headers/britemap.h linguist-language=C
+headers/stb_img/** linguist-vendored
