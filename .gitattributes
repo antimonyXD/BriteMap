@@ -1,4 +1,0 @@
-*.* linguist-detectable=false
-*.c linguist-detectable=true
-
-headers/* linguist-vendored
